@@ -1,6 +1,6 @@
 [package]
 name = "csv_parser_rs"
-version = "0.1.0"
+version = "0.1.2"
 edition = "2021"
 description = "A fast CSV parser for Python, written in Rust"
 license = "MIT"
