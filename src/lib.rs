@@ -104,7 +104,7 @@ fn rows_to_pylist<R: std::io::Read>(
         let record =
             result.map_err(|e| PyValueError::new_err(format!("Parse error: {}", e)))?;
         let row: Vec<&str> = record.iter().collect();
-        let py_row = PyList::new(py, row);
+        let py_row = PyList::new(py, row)?;
         out.append(py_row)?;
     }
     Ok(out.into())
@@ -112,7 +112,7 @@ fn rows_to_pylist<R: std::io::Read>(
 
 /// Python module definition.
 #[pymodule]
-fn csv_parser_rs(_py: Python<'_>, m: &PyModule) -> PyResult<()> {
+fn csv_parser_rs(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(read_csv, m)?)?;
     m.add_function(wrap_pyfunction!(parse_csv, m)?)?;
     m.add_function(wrap_pyfunction!(write_csv, m)?)?;
