@@ -1,0 +1,28 @@
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "csv-parser-rs"
+version = "0.1.0"
+description = "A fast CSV parser for Python, written in Rust"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "coffeeinit" }]
+keywords = ["csv", "parser", "rust", "pyo3"]
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/coffeeinit/csv-parser-rs"
+Repository = "https://github.com/coffeeinit/csv-parser-rs"
+PyPI = "https://pypi.org/project/csv-parser-rs/"
+
+[tool.maturin]
+module-name = "csv_parser_rs"
+features = ["pyo3/extension-module"]
