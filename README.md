@@ -1,7 +1,7 @@
 # csv-parser-rs
 
 [![CI](https://github.com/coffeeinit/csv-parser-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/coffeeinit/csv-parser-rs/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/csv-parser-rs.svg)](https://pypi.org/project/csv-parser-rs/)
+[![PyPI](https://img.shields.io/pypi/v/csv-parser-rs.svg?label=PyPI&cacheSeconds=300)](https://pypi.org/project/csv-parser-rs/)
 
 A fast CSV parser for Python. The parser logic is written in Rust, exposed
 to Python through [PyO3](https://pyo3.rs) and the
